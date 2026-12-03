@@ -260,20 +260,13 @@
       .svc h3 { font-size: 1.22rem; font-weight: 600; margin-bottom: 8px; padding-right: 30px; }
       .svc p { color: var(--ink-2); font-size: 0.95rem; }
 
-      /* ---------- Per-service 3D visuals ---------- */
-      .svc-3d {
+      /* ---------- Per-service photos ---------- */
+      .svc-photo {
         position: relative; height: 148px; margin: -8px -8px 14px;
         border-radius: 6px; overflow: hidden;
-        background: linear-gradient(180deg, #bfd9ee 0%, #e8f1f9 100%);
+        background: var(--chip);
       }
-      .svc-3d img, .mp-visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
-      .tag3d {
-        position: absolute; top: 8px; left: 8px; z-index: 2;
-        background: var(--navy); color: #fff; font-family: "Barlow Condensed", sans-serif;
-        font-weight: 600; letter-spacing: 0.12em; font-size: 0.72rem; text-transform: uppercase;
-        padding: 3px 8px; border-radius: 4px; pointer-events: none;
-      }
-      .tag3d b { color: #ff6b6f; }
+      .svc-photo img, .mp-visual img { display: block; width: 100%; height: 100%; object-fit: cover; }
       .svc .no {
         z-index: 2; top: 10px; right: 10px; font-size: 1.15rem;
         background: rgba(10, 42, 94, 0.62); color: #fff; padding: 1px 8px; border-radius: 4px;
@@ -376,7 +369,7 @@
           <a href="#services">Services</a>
           <a href="#why">Why Us</a>
           <a href="#contact">Contact</a>
-          <a class="call-btn" href="tel:+923091298355">Call Us</a>
+          <a class="call-btn" href="tel:+923040355449">Call Us</a>
         </nav>
       </div>
     </header>
@@ -465,7 +458,7 @@
             <p>Civil, road and mechanical construction works, plus solid concrete blocks — delivered to specified engineering standards, within the allotted time.</p>
           </div>
           <div class="manpower">
-            <div class="mp-visual" data-scene="manpower" data-alt="3D view of Maaz Enterprises manpower at work — workers in hard hats building on a construction site"><span class="tag3d"><b>3D</b> View</span></div>
+            <div class="mp-visual"><img src="assets/svc-manpower.jpg" alt="Construction workers in hard hats and safety vests standing on a building site" /></div>
             <div class="mp-copy">
               <span class="kick">Manpower Supply</span>
               <h3>Manpower that builds</h3>
@@ -474,28 +467,28 @@
           </div>
           <div class="svc-grid">
             <article class="svc">
-              <div class="svc-3d" data-scene="civil" data-alt="3D view of a civil construction site — a concrete frame rising with a tower crane and workers"><span class="tag3d"><b>3D</b> View</span></div>
+              <div class="svc-photo"><img src="assets/svc-civil.jpg" alt="A concrete building frame under construction with a tower crane beside it" loading="lazy" /></div>
               <span class="no">01</span>
               <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-4h6v4"/><path d="M9 10h.01M15 10h.01M12 13h.01"/></svg></div>
               <h3>Civil Construction</h3>
               <p>Civil construction works delivered to specified engineering standards, within the allotted time.</p>
             </article>
             <article class="svc">
-              <div class="svc-3d" data-scene="road" data-alt="3D view of road construction — a road roller compacting a fresh road, with cones and a worker"><span class="tag3d"><b>3D</b> View</span></div>
+              <div class="svc-photo"><img src="assets/svc-road.jpg" alt="A road roller compacting fresh asphalt, with a paver and road crew behind" loading="lazy" /></div>
               <span class="no">02</span>
               <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21 10 3M19 21 14 3"/><path d="M12 6v2M12 11v2M12 16v2"/></svg></div>
               <h3>Road Construction</h3>
               <p>Road construction and repair works for industrial estates, plants and commercial sites.</p>
             </article>
             <article class="svc">
-              <div class="svc-3d" data-scene="piping" data-alt="3D view of mechanical piping work — steel pipes, flanges and a valve on an industrial site"><span class="tag3d"><b>3D</b> View</span></div>
+              <div class="svc-photo"><img src="assets/svc-piping.jpg" alt="Workers inspecting large steel pipes at an industrial plant" loading="lazy" /></div>
               <span class="no">03</span>
               <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg></div>
               <h3>Mechanical Engineering, Piping &amp; Structure Maintenance</h3>
               <p>Mechanical works, piping and structural maintenance for industrial plants and facilities.</p>
             </article>
             <article class="svc">
-              <div class="svc-3d" data-scene="blocks" data-alt="3D view of solid concrete blocks — stacks of blocks on pallets with a worker stacking them"><span class="tag3d"><b>3D</b> View</span></div>
+              <div class="svc-photo"><img src="assets/svc-blocks.jpg" alt="Stacks of concrete blocks on wooden pallets at a supply yard" loading="lazy" /></div>
               <span class="no">04</span>
               <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h18M3 15h18M9 3v6M15 9v6M9 15v6M15 3v6"/><rect x="3" y="3" width="18" height="18"/></svg></div>
               <h3>Solid Concrete Blocks</h3>
@@ -515,28 +508,28 @@
           </div>
           <div class="svc-grid">
             <article class="svc">
-              <div class="svc-3d" data-scene="scrap" data-alt="3D view of wood and iron scrap — plank stacks, iron pieces and drums ready for collection"><span class="tag3d"><b>3D</b> View</span></div>
+              <div class="svc-photo"><img src="assets/svc-scrap.jpg" alt="A large pile of iron and steel scrap at a recycling yard, with a gantry crane behind" loading="lazy" /></div>
               <span class="no">05</span>
               <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 19a4 4 0 0 1-3-7.5A5 5 0 0 1 12 5a5 5 0 0 1 8 6.5A4 4 0 0 1 17 19"/><path d="M12 12v9M8.5 15.5 12 12l3.5 3.5"/></svg></div>
               <h3>Wood Scrap &amp; Iron Scrap</h3>
               <p>Collection, handling and supply of wood scrap and iron scrap for recycling and industry.</p>
             </article>
             <article class="svc">
-              <div class="svc-3d" data-scene="garbage" data-alt="3D view of garbage collection — a collection truck, waste bins and a worker"><span class="tag3d"><b>3D</b> View</span></div>
+              <div class="svc-photo"><img src="assets/svc-garbage.jpg" alt="A worker in a high-visibility uniform at the back of a green garbage collection truck" loading="lazy" /></div>
               <span class="no">06</span>
               <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V7h11v10M14 10h4l3 3v4h-7"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></svg></div>
               <h3>Garbage Collection</h3>
               <p>Reliable garbage collection and site waste removal for industrial and commercial premises.</p>
             </article>
             <article class="svc">
-              <div class="svc-3d" data-scene="supply" data-alt="3D view of general items supply — cartons, barrels and crates ready for delivery"><span class="tag3d"><b>3D</b> View</span></div>
+              <div class="svc-photo"><img src="assets/svc-supply.jpg" alt="A forklift lifting boxed supplies in a warehouse aisle lined with shelved cartons" loading="lazy" /></div>
               <span class="no">07</span>
               <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
               <h3>General Items Supply</h3>
               <p>General order supplies — the items your site and office need, sourced and delivered on time.</p>
             </article>
             <article class="svc">
-              <div class="svc-3d" data-scene="flyash" data-alt="3D view of fly-ash collection and transportation — a silo loading fly ash into a dumper truck"><span class="tag3d"><b>3D</b> View</span></div>
+              <div class="svc-photo"><img src="assets/svc-flyash.jpg" alt="Fly-ash silos and tanker trucks at a power plant loading facility" loading="lazy" /></div>
               <span class="no">08</span>
               <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21h20"/><path d="M4 21V10l5 3V10l5 3V5h4a2 2 0 0 1 2 2v14"/><path d="M18 5V2"/></svg></div>
               <h3>Fly-ash, Gypsum &amp; Bolter</h3>
@@ -607,11 +600,11 @@
           <div class="contact-grid">
             <div class="ccard">
               <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg></div>
-              <div><h3>Phone</h3><a class="big" href="tel:+923091298355">+92 309 1298355</a></div>
+              <div><h3>Phone</h3><a class="big" href="tel:+923040355449">+92 304 0355449</a></div>
             </div>
             <div class="ccard">
               <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
-              <div><h3>Email</h3><a class="big" href="mailto:moosaco062@gmail.com">moosaco062@gmail.com</a></div>
+              <div><h3>Email</h3><a class="big" href="mailto:maazeenterprises@gmail.com">maazeenterprises@gmail.com</a></div>
             </div>
             <div class="ccard">
               <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
@@ -623,9 +616,9 @@
             </div>
           </div>
           <div class="contact-ctas">
-            <a class="btn btn-red" href="tel:+923091298355">Call Now</a>
-            <a class="btn btn-wa" href="https://wa.me/923091298355" target="_blank" rel="noopener">WhatsApp Us</a>
-            <a class="btn btn-outline" href="mailto:moosaco062@gmail.com?subject=Enquiry%20—%20Maaz%20Enterprises">Send an Enquiry</a>
+            <a class="btn btn-red" href="tel:+923040355449">Call Now</a>
+            <a class="btn btn-wa" href="https://wa.me/923040355449" target="_blank" rel="noopener">WhatsApp Us</a>
+            <a class="btn btn-outline" href="mailto:maazeenterprises@gmail.com?subject=Enquiry%20—%20Maaz%20Enterprises">Send an Enquiry</a>
           </div>
         </div>
       </section>
@@ -650,8 +643,8 @@
           <div>
             <h3>Contact</h3>
             <ul class="foot-links">
-              <li><a href="tel:+923091298355">+92 309 1298355</a></li>
-              <li><a href="mailto:moosaco062@gmail.com">moosaco062@gmail.com</a></li>
+              <li><a href="tel:+923040355449">+92 304 0355449</a></li>
+              <li><a href="mailto:maazeenterprises@gmail.com">maazeenterprises@gmail.com</a></li>
               <li>Bin Qasim, Karachi, Pakistan</li>
             </ul>
           </div>
@@ -1323,506 +1316,6 @@
             }
           };
         }
-      })();
-    </script>
-    <script>
-      // Per-service 3D visuals. Each mini scene is built with three.js and
-      // rendered ONCE to a still image, eagerly on load (sequentially, via
-      // one shared offscreen renderer) — no extra animation loops, so the
-      // page stays light on phones.
-      (function () {
-        "use strict";
-        if (typeof THREE === "undefined") return;
-        var targets = document.querySelectorAll("[data-scene]");
-        if (!targets.length) return;
-
-        var renderer;
-        try {
-          renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
-        } catch (e) { return; }
-        renderer.setPixelRatio(1);
-        renderer.shadowMap.enabled = true;
-        renderer.shadowMap.type = THREE.PCFShadowMap;
-        renderer.toneMapping = THREE.ACESFilmicToneMapping;
-        renderer.toneMappingExposure = 1.05;
-        renderer.outputColorSpace = THREE.SRGBColorSpace;
-        var envTex = null;
-        try {
-          var pmrem = new THREE.PMREMGenerator(renderer);
-          envTex = pmrem.fromScene(new THREE.RoomEnvironment(), 0.04).texture;
-        } catch (e) { envTex = null; }
-
-        function M(color, rough, metal) {
-          return new THREE.MeshStandardMaterial({ color: color, roughness: rough == null ? 0.85 : rough, metalness: metal || 0 });
-        }
-        var MATS = {
-          concrete: M(0xa9b1b9, 0.95), concD: M(0x8f979f, 0.95),
-          steel: M(0x9aa4ad, 0.35, 0.8), steelLight: M(0xc9cfd4, 0.5, 0.5),
-          red: M(0xd81f26, 0.45, 0.2), navy: M(0x0a2a5e, 0.5, 0.2), blue: M(0x0f4c9c, 0.5, 0.2),
-          block: M(0xc3c8cd, 0.95), hazard: M(0xf5b301, 0.55, 0.1), orange: M(0xe8641b, 0.6),
-          cable: M(0x2b2f33, 0.5, 0.6), wood: M(0x9a7b52, 0.9), rust: M(0x8a5a3b, 0.8, 0.4),
-          ash: M(0xb9bcbe, 1), glass: M(0x9fd0f2, 0.12, 0.2), asphalt: M(0x3c4249, 1),
-          dash: M(0xf3d34a, 0.8), carton: M(0xc8a06a, 0.9), green: M(0x4e7d5a, 0.6, 0.1),
-          white: M(0xf2f2f2, 0.7), bag: M(0x3a3f45, 0.9)
-        };
-        var vestY = M(0xf5b301, 0.7), vestO = M(0xe8641b, 0.7), pantsM = M(0x2e3d52, 0.9),
-            skinM = M(0xc98d64, 0.75), hatYM = M(0xffd21f, 0.35), hatWM = M(0xf2f2f2, 0.35),
-            silverM = M(0xd7dde3, 0.35, 0.6);
-
-        function box(parent, w, h, d, mat, x, y, z, ry) {
-          var m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
-          m.position.set(x || 0, y || 0, z || 0);
-          if (ry) m.rotation.y = ry;
-          m.castShadow = true; m.receiveShadow = true;
-          parent.add(m);
-          return m;
-        }
-        function cyl(parent, rt, rb, h, mat, x, y, z, seg) {
-          var m = new THREE.Mesh(new THREE.CylinderGeometry(rt, rb, h, seg || 18), mat);
-          m.position.set(x || 0, y || 0, z || 0);
-          m.castShadow = true; m.receiveShadow = true;
-          parent.add(m);
-          return m;
-        }
-        function cone(parent, r, h, mat, x, y, z, seg) {
-          var m = new THREE.Mesh(new THREE.ConeGeometry(r, h, seg || 20), mat);
-          m.position.set(x || 0, y || 0, z || 0);
-          m.castShadow = true; m.receiveShadow = true;
-          parent.add(m);
-          return m;
-        }
-        function pipe3(parent, ax, ay, az, bx, by, bz, r, mat) {
-          var a = new THREE.Vector3(ax, ay, az), b = new THREE.Vector3(bx, by, bz);
-          var dir = new THREE.Vector3().subVectors(b, a);
-          var len = dir.length();
-          var m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, len, 10), mat);
-          m.position.copy(a).addScaledVector(dir, 0.5);
-          m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
-          m.castShadow = true;
-          parent.add(m);
-          return m;
-        }
-
-        function baseScene() {
-          var s = new THREE.Scene();
-          s.background = new THREE.Color(0xbfd9ee);
-          s.fog = new THREE.Fog(0xbfd9ee, 42, 100);
-          if (envTex) s.environment = envTex;
-          s.add(new THREE.HemisphereLight(0xcfe5ff, 0x8a7f6d, 0.65));
-          var sun = new THREE.DirectionalLight(0xfff2dd, 2.3);
-          sun.position.set(14, 20, 10);
-          sun.castShadow = true;
-          sun.shadow.mapSize.set(1024, 1024);
-          sun.shadow.camera.left = -18; sun.shadow.camera.right = 18;
-          sun.shadow.camera.top = 18; sun.shadow.camera.bottom = -18;
-          sun.shadow.camera.near = 1; sun.shadow.camera.far = 60;
-          sun.shadow.bias = -0.0004;
-          s.add(sun);
-          var fill = new THREE.DirectionalLight(0xbcd6f5, 0.5);
-          fill.position.set(-12, 9, -10);
-          s.add(fill);
-          var g = new THREE.Mesh(new THREE.CircleGeometry(60, 40), M(0x9aa1a8, 1));
-          g.rotation.x = -Math.PI / 2;
-          g.receiveShadow = true;
-          s.add(g);
-          return s;
-        }
-
-        function worker(parent, x, y, z, rotY, pose, vest, hat) {
-          var g = new THREE.Group();
-          g.position.set(x, y, z);
-          g.rotation.y = rotY;
-          parent.add(g);
-          box(g, 0.17, 0.78, 0.19, pantsM, -0.12, 0.39, 0);
-          box(g, 0.17, 0.78, 0.19, pantsM, 0.12, 0.39, 0);
-          box(g, 0.19, 0.09, 0.3, MATS.cable, -0.12, 0.05, 0.05);
-          box(g, 0.19, 0.09, 0.3, MATS.cable, 0.12, 0.05, 0.05);
-          var torso = new THREE.Group();
-          torso.position.y = 0.78;
-          g.add(torso);
-          box(torso, 0.54, 0.62, 0.3, vest, 0, 0.31, 0);
-          box(torso, 0.56, 0.09, 0.32, silverM, 0, 0.32, 0);
-          var head = new THREE.Mesh(new THREE.SphereGeometry(0.16, 14, 12), skinM);
-          head.position.y = 0.78; head.castShadow = true;
-          torso.add(head);
-          var hatM = new THREE.Mesh(new THREE.SphereGeometry(0.195, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), hat);
-          hatM.position.y = 0.83; hatM.castShadow = true;
-          torso.add(hatM);
-          var brim = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, 0.035, 16), hat);
-          brim.position.y = 0.83; brim.castShadow = true;
-          torso.add(brim);
-          function arm(side) {
-            var a = new THREE.Group();
-            a.position.set(0.34 * side, 0.56, 0);
-            torso.add(a);
-            box(a, 0.13, 0.58, 0.15, vest, 0, -0.26, 0);
-            box(a, 0.12, 0.13, 0.13, skinM, 0, -0.6, 0);
-            return a;
-          }
-          var al = arm(-1), ar = arm(1);
-          if (pose === "guide") { al.rotation.x = -2.6; ar.rotation.x = -2.6; }
-          else if (pose === "bend") { torso.rotation.x = 0.4; al.rotation.x = -0.7; ar.rotation.x = -0.7; }
-          else if (pose === "hammer") { ar.rotation.x = -1.9; al.rotation.x = -0.5; torso.rotation.x = 0.12; }
-          else if (pose === "carry") { al.rotation.x = -1.15; ar.rotation.x = -1.15; }
-          return g;
-        }
-
-        function blockStack(parent, x, z, rows, ry, pallet) {
-          var g = new THREE.Group();
-          g.position.set(x, 0, z);
-          if (ry) g.rotation.y = ry;
-          parent.add(g);
-          var y0 = 0;
-          if (pallet) { box(g, rows * 1.28 + 0.3, 0.14, 1.5, MATS.wood, 0, 0.07, 0); y0 = 0.14; }
-          for (var r = 0; r < rows; r++) {
-            var n = rows - r;
-            for (var i = 0; i < n; i++) {
-              box(g, 1.2, 0.45, 0.6, MATS.block, (i - (n - 1) / 2) * 1.28, y0 + 0.23 + r * 0.47, 0);
-            }
-          }
-          return g;
-        }
-
-        function frame(parent, x, z, cols, floors, w, d) {
-          var g = new THREE.Group();
-          g.position.set(x, 0, z);
-          parent.add(g);
-          var FH = 3.1, i, f;
-          var xs = [];
-          for (i = 0; i < cols; i++) xs.push(-w / 2 + i * (w / (cols - 1)));
-          for (f = 0; f <= floors; f++) {
-            box(g, w + 1.2, 0.35, d + 1.2, f === floors ? MATS.concD : MATS.concrete, 0, f * FH + 0.17, 0);
-          }
-          xs.forEach(function (cx) {
-            [-d / 2, d / 2].forEach(function (cz) {
-              box(g, 0.55, floors * FH, 0.55, MATS.concrete, cx, (floors * FH) / 2, cz);
-            });
-          });
-          return { group: g, topY: floors * FH + 0.35 };
-        }
-
-        function barrier(parent, x, z, ry) {
-          var g = new THREE.Group();
-          g.position.set(x, 0, z);
-          if (ry) g.rotation.y = ry;
-          parent.add(g);
-          box(g, 4.6, 0.85, 0.16, MATS.white, 0, 0.65, 0);
-          box(g, 4.6, 0.3, 0.18, MATS.red, 0, 0.82, 0);
-          box(g, 0.12, 0.65, 0.3, MATS.steel, -2, 0.32, 0);
-          box(g, 0.12, 0.65, 0.3, MATS.steel, 2, 0.32, 0);
-          return g;
-        }
-        function coneT(parent, x, z) {
-          cone(parent, 0.32, 0.85, MATS.orange, x, 0.43, z, 14);
-          box(parent, 0.7, 0.06, 0.7, MATS.orange, x, 0.03, z);
-        }
-        function wheel(parent, x, y, z) {
-          var m = cyl(parent, 0.55, 0.55, 0.35, MATS.cable, x, y, z, 18);
-          m.rotation.x = Math.PI / 2;
-          return m;
-        }
-        function truck(parent, x, z, rotY, bodyMat, heapMat) {
-          var g = new THREE.Group();
-          g.position.set(x, 0, z);
-          g.rotation.y = rotY;
-          parent.add(g);
-          box(g, 6.6, 0.35, 2.2, MATS.cable, 0, 0.8, 0);
-          box(g, 1.8, 1.6, 2.15, MATS.navy, 2.7, 1.85, 0);
-          box(g, 1.2, 0.62, 2.18, MATS.glass, 2.85, 2.25, 0);
-          box(g, 4.5, 1.55, 2.35, bodyMat, -1.0, 1.95, 0);
-          box(g, 4.5, 0.18, 2.35, MATS.red, -1.0, 2.82, 0);
-          if (heapMat) {
-            var heap = new THREE.Mesh(new THREE.SphereGeometry(1.5, 18, 12), heapMat);
-            heap.scale.set(1.45, 0.42, 0.72);
-            heap.position.set(-1.0, 2.75, 0);
-            heap.castShadow = true;
-            g.add(heap);
-          }
-          wheel(g, 2.6, 0.55, 1.08); wheel(g, 2.6, 0.55, -1.08);
-          wheel(g, -1.9, 0.55, 1.08); wheel(g, -1.9, 0.55, -1.08);
-          return g;
-        }
-
-        var BUILDERS = {
-          manpower: function (s) {
-            var f = frame(s, -1.5, -2, 3, 1, 8.4, 6.2);
-            worker(s, -1.2, f.topY, -1.8, 0.6, "guide", vestO, hatWM);
-            blockStack(s, 4.6, 2.8, 3, 0.3);
-            worker(s, 3.1, 0, 1.1, -0.9, "bend", vestY, hatYM);
-            worker(s, -5.8, 0, 2.6, 1.2, "hammer", vestY, hatYM);
-            barrier(s, 1.5, 5.8, 0);
-            coneT(s, -6.8, 5.4); coneT(s, 7.4, 4.8);
-          },
-          civil: function (s) {
-            var f = frame(s, -2, -2.5, 3, 2, 9.6, 6.6);
-            var cr = new THREE.Group();
-            cr.position.set(6.5, 0, -3.5);
-            s.add(cr);
-            box(cr, 3, 0.6, 3, MATS.concD, 0, 0.3, 0);
-            box(cr, 0.8, 13, 0.8, MATS.red, 0, 7.1, 0);
-            box(cr, 11, 0.7, 0.7, MATS.red, -2.5, 13.2, 0);
-            box(cr, 1, 1.8, 1.4, MATS.concD, -7.6, 12.2, 0);
-            cyl(cr, 0.03, 0.03, 5.6, MATS.cable, -5.5, 10.4, 0, 6);
-            var ld = new THREE.Group();
-            ld.position.set(-5.5, 7.5, 0);
-            cr.add(ld);
-            box(ld, 2.4, 0.12, 1.2, MATS.wood, 0, 0, 0);
-            box(ld, 1.1, 0.42, 1.1, MATS.block, -0.58, 0.27, 0);
-            box(ld, 1.1, 0.42, 1.1, MATS.block, 0.58, 0.27, 0);
-            worker(s, -2, f.topY, -2, -0.5, "guide", vestO, hatWM);
-            worker(s, 2.8, 0, 3.4, -1.1, "bend", vestY, hatYM);
-            blockStack(s, -7.8, 3.2, 3, -0.2);
-            barrier(s, 3.5, 5.9, 0);
-          },
-          road: function (s) {
-            var rd = new THREE.Group();
-            rd.rotation.y = -0.32;
-            s.add(rd);
-            box(rd, 30, 0.12, 7.5, MATS.asphalt, 0, 0.06, 0);
-            for (var i = -3; i <= 3; i++) box(rd, 2.2, 0.04, 0.3, MATS.dash, i * 4, 0.14, 0);
-            var rl = new THREE.Group();
-            rl.position.set(-4.2, 0.12, 0.3);
-            rl.rotation.y = Math.PI;
-            rd.add(rl);
-            var drum = cyl(rl, 0.95, 0.95, 2.3, MATS.steel, 1.6, 0.95, 0, 22);
-            drum.rotation.x = Math.PI / 2;
-            box(rl, 2.8, 1.4, 2.1, MATS.hazard, -0.9, 1.6, 0);
-            box(rl, 0.14, 1.1, 0.14, MATS.cable, -1.9, 2.85, -0.85);
-            box(rl, 0.14, 1.1, 0.14, MATS.cable, -0.1, 2.85, -0.85);
-            box(rl, 2.2, 0.12, 2, MATS.navy, -1, 3.45, 0);
-            var rw = cyl(rl, 0.6, 0.6, 0.3, MATS.cable, -2.1, 0.6, 0.95, 16);
-            rw.rotation.x = Math.PI / 2;
-            var rw2 = cyl(rl, 0.6, 0.6, 0.3, MATS.cable, -2.1, 0.6, -0.95, 16);
-            rw2.rotation.x = Math.PI / 2;
-            coneT(rd, 3.4, 2.9); coneT(rd, 6.4, 2.9); coneT(rd, 3.4, -2.9);
-            worker(rd, 5.2, 0.12, -3.1, 2.6, "guide", vestY, hatYM);
-            box(s, 7, 9, 7, MATS.navy, -13, 4.5, -12);
-            box(s, 6, 6, 6, MATS.blue, 14, 3, -13);
-          },
-          piping: function (s) {
-            var rows = [
-              { y: 2.35, z: -1.4 },
-              { y: 1.1, z: 0.4 }
-            ];
-            rows.forEach(function (r) {
-              var p = cyl(s, 0.55, 0.55, 13, MATS.steel, 0, r.y, r.z, 20);
-              p.rotation.z = Math.PI / 2;
-              [-4.2, 0, 4.2].forEach(function (fx) {
-                var fl = cyl(s, 0.72, 0.72, 0.28, MATS.navy, fx, r.y, r.z, 20);
-                fl.rotation.z = Math.PI / 2;
-              });
-            });
-            [-5, 0, 5].forEach(function (sx) {
-              box(s, 0.5, 1, 3.6, MATS.concD, sx, 0.5, -0.5);
-            });
-            cyl(s, 0.16, 0.16, 0.65, MATS.steel, 3, 1.97, 0.4, 10);
-            var valve = new THREE.Mesh(new THREE.TorusGeometry(0.42, 0.07, 10, 22), MATS.red);
-            valve.position.set(3, 2.38, 0.4);
-            valve.rotation.x = Math.PI / 2;
-            valve.castShadow = true;
-            s.add(valve);
-            box(s, 0.35, 4.6, 0.35, MATS.navy, -5.5, 2.3, -3.4);
-            box(s, 0.35, 4.6, 0.35, MATS.navy, 5.5, 2.3, -3.4);
-            box(s, 11.4, 0.4, 0.4, MATS.navy, 0, 4.7, -3.4);
-            worker(s, 1.1, 0, 2.9, 2.9, "hammer", vestO, hatWM);
-            worker(s, -3.4, 0, 3.4, 2.4, "guide", vestY, hatYM);
-          },
-          blocks: function (s) {
-            blockStack(s, -4.6, -1.8, 4, 0.15, true);
-            blockStack(s, 1.2, -3.2, 3, -0.1, true);
-            blockStack(s, 5.8, -0.6, 2, 0.35, true);
-            var wall = new THREE.Group();
-            wall.position.set(-3.4, 0, 3.4);
-            wall.rotation.y = 0.25;
-            s.add(wall);
-            for (var r = 0; r < 3; r++) {
-              for (var i = 0; i < 5; i++) {
-                box(wall, 1.2, 0.45, 0.6, MATS.block, (i - 2) * 1.28 + (r % 2 ? 0.64 : 0), 0.23 + r * 0.47, 0);
-              }
-            }
-            worker(s, 1.8, 0, 3.1, -2.2, "bend", vestY, hatYM);
-            box(s, 1.2, 0.45, 0.6, MATS.block, 2.9, 0.23, 2.2, 0.5);
-            coneT(s, 6.8, 3.4);
-          },
-          scrap: function (s) {
-            var i;
-            for (i = 0; i < 6; i++) {
-              var pl = box(s, 5.5, 0.18, 0.9, MATS.wood, -4.6, 0.2 + i * 0.2, -2.6);
-              pl.rotation.y = i % 2 ? 0.045 : -0.03;
-            }
-            for (i = 0; i < 3; i++) {
-              box(s, 5.8, 0.3, 0.35, MATS.steel, -4.4, 0.25 + i * 0.34, 3);
-            }
-            var pieces = [
-              [2.2, 0.35, 0.4, 0.4], [3.1, 0.6, -0.3, 1.1], [1.6, 0.85, 0.9, 2.2],
-              [2.8, 1.05, 0.2, 0.8], [2.4, 1.3, 0.6, 1.7], [3.4, 0.3, 1.1, 2.8]
-            ];
-            pieces.forEach(function (p) {
-              var b = box(s, 1.9, 0.16, 0.34, MATS.rust, p[0], p[1], p[2]);
-              b.rotation.y = p[3];
-              b.rotation.z = 0.12;
-            });
-            var pipeA = cyl(s, 0.22, 0.22, 3.4, MATS.rust, 2.6, 0.24, 2.2, 12);
-            pipeA.rotation.z = Math.PI / 2; pipeA.rotation.y = 0.5;
-            var pipeB = cyl(s, 0.22, 0.22, 3, MATS.steel, 2.9, 0.62, 2.4, 12);
-            pipeB.rotation.z = Math.PI / 2; pipeB.rotation.y = 0.5;
-            cyl(s, 0.55, 0.55, 1.5, MATS.rust, 6.6, 0.75, -2.2, 16);
-            cyl(s, 0.55, 0.55, 1.5, MATS.navy, 7.5, 0.75, -1.2, 16);
-            var tipped = cyl(s, 0.55, 0.55, 1.5, MATS.steel, 6.9, 0.55, 0.6, 16);
-            tipped.rotation.z = Math.PI / 2;
-            worker(s, -0.6, 0, 3.4, 2.8, "carry", vestO, hatWM);
-          },
-          garbage: function (s) {
-            truck(s, -1.6, -1.6, 0.15, MATS.green, null);
-            function bin(x, z, ry) {
-              var g = new THREE.Group();
-              g.position.set(x, 0, z);
-              if (ry) g.rotation.y = ry;
-              s.add(g);
-              cyl(g, 0.62, 0.5, 1.25, MATS.navy, 0, 0.63, 0, 16);
-              cyl(g, 0.66, 0.66, 0.1, MATS.red, 0, 1.3, 0, 16);
-              return g;
-            }
-            bin(3.9, 1.6, 0);
-            bin(5.3, 0.6, 0.4);
-            [[2.6, 3.1], [3.3, 3.7], [4.7, 2.9]].forEach(function (p) {
-              var bag = new THREE.Mesh(new THREE.SphereGeometry(0.42, 12, 10), MATS.bag);
-              bag.scale.set(1, 0.78, 1);
-              bag.position.set(p[0], 0.3, p[1]);
-              bag.castShadow = true;
-              s.add(bag);
-            });
-            worker(s, 2.2, 0, 0.9, -1.9, "carry", vestY, hatYM);
-            coneT(s, -6.4, 2.4);
-          },
-          supply: function (s) {
-            box(s, 3.6, 0.14, 2.6, MATS.wood, -3.6, 0.07, -1.2);
-            box(s, 1.5, 1.1, 1.2, MATS.carton, -4.4, 0.69, -1.6);
-            box(s, 1.3, 0.95, 1.1, MATS.carton, -2.8, 0.62, -1.5);
-            box(s, 1.4, 1, 1.15, MATS.carton, -3.7, 1.65, -1.4, 0.15);
-            box(s, 1.1, 0.8, 1, MATS.carton, -3.5, 2.55, -1.5, -0.1);
-            cyl(s, 0.62, 0.62, 1.5, MATS.blue, 3.4, 0.75, -2.4, 18);
-            cyl(s, 0.62, 0.62, 1.5, MATS.blue, 4.8, 0.75, -2.1, 18);
-            cyl(s, 0.62, 0.62, 1.5, MATS.navy, 4.1, 0.75, -3.6, 18);
-            box(s, 1.7, 1.1, 1.3, MATS.wood, 2.6, 0.55, 2.4, 0.3);
-            box(s, 1.5, 0.95, 1.2, MATS.wood, 2.8, 1.58, 2.5, 0.22);
-            box(s, 1.3, 0.9, 1.05, MATS.carton, 5.6, 0.45, 1.6, -0.2);
-            var wk = worker(s, 0.2, 0, 1.4, 0.5, "carry", vestO, hatWM);
-            box(wk, 0.72, 0.55, 0.55, MATS.carton, 0, 1.02, 0.5);
-          },
-          flyash: function (s) {
-            var silo = new THREE.Group();
-            silo.position.set(-3.4, 0, -2.9);
-            s.add(silo);
-            [[-1.6, -1.6], [1.6, -1.6], [-1.6, 1.6], [1.6, 1.6]].forEach(function (p) {
-              box(silo, 0.3, 3.4, 0.3, MATS.steel, p[0], 1.7, p[1]);
-            });
-            cyl(silo, 2.3, 0.55, 2.2, MATS.steelLight, 0, 4.5, 0, 24);
-            cyl(silo, 2.3, 2.3, 5.5, MATS.steelLight, 0, 8.35, 0, 24);
-            cyl(silo, 2.34, 2.34, 0.5, MATS.red, 0, 9.9, 0, 24);
-            cone(silo, 2.45, 1.1, MATS.concD, 0, 11.65, 0, 24);
-            cyl(silo, 0.28, 0.28, 1.4, MATS.steel, 0.9, 12.4, 0, 10);
-            truck(s, 2.2, -2.2, 0, MATS.steel, MATS.ash);
-            pipe3(s, -3.4, 3.6, -2.9, 0.9, 3.15, -2.3, 0.3, MATS.steel);
-            pipe3(s, -2.6, 3.35, -2.85, 1, 2.95, -2.25, 0.15, MATS.ash);
-            cone(s, 2.6, 1.8, MATS.ash, 6.8, 0.9, 2.6, 24);
-            cone(s, 1.7, 1.2, MATS.ash, 4.6, 0.6, 4.1, 20);
-            cyl(s, 1.05, 1.5, 13, MATS.concD, -11, 6.5, -9.5, 20);
-            cyl(s, 1.16, 1.32, 1.7, MATS.red, -11, 11.6, -9.5, 20);
-            worker(s, 4.4, 0, 0.9, -2.4, "guide", vestY, hatYM);
-          }
-        };
-
-        var CAMS = {
-          manpower: [[10.5, 6.5, 12.5], [0, 1.8, 0]],
-          civil: [[13, 9, 15], [0, 3, -1]],
-          road: [[11, 7.5, 13], [0, 1, 0]],
-          piping: [[11, 6.5, 12.5], [0, 1.8, -0.5]],
-          blocks: [[10.5, 6.5, 12], [0, 1.2, 0]],
-          scrap: [[11, 7, 13], [0, 1, 0]],
-          garbage: [[12, 7, 13.5], [0, 1.6, 0]],
-          supply: [[10.5, 6.5, 12.5], [0, 1.4, 0]],
-          flyash: [[13.5, 8, 15.5], [-0.5, 3.2, -1.5]]
-        };
-
-        function renderInto(el) {
-          var kind = el.getAttribute("data-scene");
-          var build = BUILDERS[kind];
-          if (!build) return false;
-          var w = el.clientWidth, h = el.clientHeight;
-          if (!w || !h) return false;
-          var rw = Math.min(w * 2, 1600), rh = Math.round(rw * h / w);
-          renderer.setSize(rw, rh, false);
-          var scene = baseScene();
-          build(scene);
-          var cam = new THREE.PerspectiveCamera(42, w / h, 0.1, 220);
-          var cp = CAMS[kind] || [[12, 7, 14], [0, 2.5, 0]];
-          cam.position.set(cp[0][0], cp[0][1], cp[0][2]);
-          cam.lookAt(cp[1][0], cp[1][1], cp[1][2]);
-          renderer.render(scene, cam);
-          var img = new Image();
-          img.src = renderer.domElement.toDataURL("image/png");
-          img.alt = el.getAttribute("data-alt") || "";
-          el.appendChild(img);
-          scene.traverse(function (o) { if (o.geometry) o.geometry.dispose(); });
-          return true;
-        }
-
-        // A slot counts as done only once its still image is actually in
-        // the DOM — a failed or zero-size attempt stays eligible for retry.
-        var done = [];
-        function isDone(el) { return done.indexOf(el) !== -1; }
-        function handle(el) {
-          if (isDone(el)) return true;
-          var ok = false;
-          try { ok = renderInto(el); } catch (e) { ok = false; }
-          if (ok) done.push(el);
-          return ok;
-        }
-
-        // Render eagerly on load, one scene at a time, whether or not the
-        // reader ever scrolls: the stills must also exist for full-page
-        // captures, which never scroll and so never trip the observer.
-        // The observer below only hurries a slot that scrolls into view
-        // before its turn in the queue.
-        var queue = [];
-        for (var q = 0; q < targets.length; q++) queue.push(targets[q]);
-        var pumping = false;
-        function pump() {
-          if (pumping) return;
-          pumping = true;
-          (function step() {
-            while (queue.length && isDone(queue[0])) queue.shift();
-            if (!queue.length) { pumping = false; return; }
-            handle(queue.shift());
-            setTimeout(step, 60);
-          })();
-        }
-        if (document.readyState === "loading") {
-          document.addEventListener("DOMContentLoaded", function () { setTimeout(pump, 40); });
-        } else {
-          setTimeout(pump, 40);
-        }
-
-        if ("IntersectionObserver" in window) {
-          var io = new IntersectionObserver(function (entries) {
-            entries.forEach(function (en) {
-              if (en.isIntersecting) {
-                handle(en.target);
-                io.unobserve(en.target);
-              }
-            });
-          }, { rootMargin: "300px" });
-          for (var i = 0; i < targets.length; i++) io.observe(targets[i]);
-        }
-
-        // Final sweep once layout has settled: retry any slot the first
-        // passes skipped (e.g. zero size before fonts/layout finished).
-        window.addEventListener("load", function () {
-          setTimeout(function () {
-            for (var k = 0; k < targets.length; k++) handle(targets[k]);
-          }, 1200);
-        });
       })();
     </script>
   </body>
